@@ -1,0 +1,60 @@
+{
+  "ינואר": [
+    { "name": "Erez Zomer" },
+    { "name": "ערן" }
+  ],
+  "פברואר": [
+    { "name": "Mor Krisher" },
+    { "name": "Roi Alon" },
+    { "name": "Stiv" },
+    { "name": "Sagi" }
+  ],
+  "מרץ": [
+    { "name": "Roy Gordon" },
+    { "name": "Lior L." },
+    { "name": "אילן בן יעקב" }
+  ],
+  "אפריל": [
+    { "name": "Michal" },
+    { "name": "Noam" },
+    { "name": "Jonathan Barrie" },
+    { "name": "Yaron" },
+    { "name": "יובי" },
+    { "name": "Eitan" }
+  ],
+  "מאי": [
+    { "name": "Tomer Kober" },
+    { "name": "Omri Meron" },
+    { "name": "Dror" }
+  ],
+  "יוני": [
+    { "name": "Rony Chudnovsky" },
+    { "name": "Eldad" },
+    { "name": "Yaniv Baram" },
+    { "name": "אייל להב" },
+    { "name": "Itay" },
+    { "name": "רמי סייג" },
+    { "name": "Maya Schwartz" },
+    { "name": "Shtub's" },
+    { "name": "חגי בדלר" }
+  ],
+  "יולי": [
+    { "name": "אריה אקרמן" }
+  ],
+  "אוגוסט": [
+    { "name": "Guy Eylot" },
+    { "name": "Nataly" }
+  ],
+  "ספטמבר": [
+    { "name": "Gal Fridman" },
+    { "name": "Chen" }
+  ],
+  "אוקטובר": [
+    { "name": "יריב" },
+    { "name": "צפריר קלר" }
+  ],
+  "נובמבר": [],
+  "דצמבר": [
+    { "name": "Daniel Binyamini" }
+  ]
+}
